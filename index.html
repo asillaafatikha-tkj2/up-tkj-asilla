@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart-Tech UP TKJ | Layanan Jaringan & Komputer Profesional</title>
+    <!-- Memuat Tailwind CSS CDN untuk styling yang cepat dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Mengatur font default dan scroll smooth */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #1f2937; /* Background utama: Dark Gray/Slate */
+        }
+        /* Style untuk navigasi aktif */
+        .nav-link:hover {
+            color: #fcd34d; /* Warna kuning saat hover (Aksen) */
+        }
+        /* Mengganti Hero Background menjadi skema gelap */
+        .hero-bg {
+            background-color: #111827; /* Darker Navy/Black */
+            background-image: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+        }
+        /* Kustomisasi scrollbar untuk tampilan yang lebih bersih (opsional) */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-thumb { background: #fcd34d; border-radius: 4px; } /* Kuning sebagai aksen */
+        ::-webkit-scrollbar-track { background: #111827; }
+
+        /* Kustomisasi untuk kartu harga */
+        .pricing-card-shadow {
+            box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+        .pricing-card-shadow:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="text-gray-100">
+
+    <!-- 1. Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-gray-900 shadow-xl border-b border-gray-700">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="#home" class="text-2xl font-extrabold text-yellow-400 tracking-wider">
+                    Smart-<span class="text-gray-100">Tech</span>
+                </a>
+                <!-- Desktop Links -->
+                <!-- Menghapus link #profil dari navigasi -->
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#layanan" class="nav-link text-gray-300 transition duration-150">Layanan</a>
+                    <a href="#galeri" class="nav-link text-gray-300 transition duration-150">Galeri</a>
+                    <a href="#pricelist" class="nav-link text-gray-300 transition duration-150">Pricelist</a>
+                    <a href="#kontak" class="nav-link text-gray-300 transition duration-150">Kontak</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-400 hover:text-yellow-400 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900 border-t border-gray-700">
+            <a href="#layanan" class="block py-3 px-4 text-sm font-medium text-gray-300 hover:bg-gray-800" onclick="closeMobileMenu()">Layanan</a>
+            <a href="#galeri" class="block py-3 px-4 text-sm font-medium text-gray-300 hover:bg-gray-800" onclick="closeMobileMenu()">Galeri</a>
+            <a href="#pricelist" class="block py-3 px-4 text-sm font-medium text-gray-300 hover:bg-gray-800" onclick="closeMobileMenu()">Pricelist</a>
+            <a href="#kontak" class="block py-3 px-4 text-sm font-medium text-gray-300 hover:bg-gray-800" onclick="closeMobileMenu()">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <header id="home" class="hero-bg py-20 sm:py-32 text-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-4xl sm:text-6xl font-extrabold mb-4 leading-tight">
+                Unit Produksi <span class="text-yellow-400">TKJ</span>
+            </h1>
+            <!-- Menambahkan nama sekolah di bawah judul utama -->
+            <p class="text-lg sm:text-2xl font-semibold mb-4 text-gray-200">
+                SMK MAARIF NU TIRTO
+            </p>
+            <h2 class="text-xl sm:text-3xl font-light mb-8 text-gray-300">
+                Solusi Teknologi Jaringan dan Komputer Terpercaya dari Siswa Berkompeten.
+            </h2>
+            <a href="#kontak" class="inline-block bg-yellow-400 text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-yellow-500 transition duration-300 transform hover:scale-105">
+                Pesan Layanan Sekarang!
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- MENGHAPUS SECTION ID="PROFIL" (Pimpinan Smart-Tech) Sesuai Permintaan User -->
+        
+        <!-- 3. Layanan UP TKJ (Services) (SEKARANG MENJADI SECTION 3) -->
+        <section id="layanan" class="py-16 sm:py-24 bg-gray-900">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-yellow-400">Layanan Smart-Tech</h2>
+                <p class="text-center text-lg text-gray-400 mb-12 max-w-2xl mx-auto">Kami menawarkan berbagai layanan teknis yang dikerjakan oleh siswa-siswa TKJ di bawah pengawasan ahli.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Layanan 1: Perbaikan PC -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-yellow-400">
+                        <!-- Foto/Ikon Layanan -->
+                        <img src="https://placehold.co/64x64/fcd34d/111827?text=PC%F0%9F%92%BB" alt="Ikon PC Service" class="w-16 h-16 object-cover rounded-lg mb-4 mx-auto md:mx-0">
+                        <h3 class="text-xl font-bold mb-3 text-gray-100">Perbaikan & Instalasi Komputer</h3>
+                        <p class="text-gray-400">Instalasi sistem operasi (Windows/Linux), perbaikan *hardware* dasar, pembersihan virus, dan *upgrade* komponen.</p>
+                    </div>
+                    <!-- Layanan 2: Jaringan -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-yellow-400">
+                        <!-- Foto/Ikon Layanan -->
+                        <img src="https://placehold.co/64x64/fcd34d/111827?text=LAN%F0%9F%8C%90" alt="Ikon Jaringan LAN" class="w-16 h-16 object-cover rounded-lg mb-4 mx-auto md:mx-0">
+                        <h3 class="text-xl font-bold mb-3 text-gray-100">Jaringan Lokal (LAN)</h3>
+                        <p class="text-gray-400">Pemasangan dan konfigurasi jaringan kantor/rumah, *crimp* kabel UTP, setting *router* dan *access point*.</p>
+                    </div>
+                    <!-- Layanan 3: Website -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-yellow-400">
+                         <!-- Foto/Ikon Layanan -->
+                        <img src="https://placehold.co/64x64/fcd34d/111827?text=WEB%E2%9C%A8" alt="Ikon Pembuatan Website" class="w-16 h-16 object-cover rounded-lg mb-4 mx-auto md:mx-0">
+                        <h3 class="text-xl font-bold mb-3 text-gray-100">Pembuatan Website Dasar</h3>
+                        <p class="text-gray-400">Pembuatan *landing page* statis, portofolio sederhana, atau website sekolah menggunakan HTML/CSS/JS.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Galeri Foto Layanan -->
+        <section id="galeri" class="py-16 sm:py-24 bg-gray-800">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-yellow-400">Dokumentasi Kami</h2>
+                <p class="text-center text-lg text-gray-400 mb-12 max-w-2xl mx-auto">Beberapa momen saat tim kami sedang bekerja melayani pelanggan dan menyelesaikan proyek.</p>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <!-- Foto 1: Instalasi Software -->
+                    <img src="https://placehold.co/600x400/1f2937/fcd34d?text=Siswa+Instalasi+OS" alt="Foto layanan siswa sedang instalasi software" class="w-full h-auto object-cover rounded-lg shadow-md transition duration-300 hover:scale-105">
+                    <!-- Foto 2: Crimp Kabel -->
+                    <img src="https://placehold.co/600x400/171717/fcd34d?text=Siswa+Crimp+Kabel" alt="Foto layanan siswa sedang crimping kabel jaringan" class="w-full h-auto object-cover rounded-lg shadow-md transition duration-300 hover:scale-105">
+                    <!-- Foto 3: Maintenance PC -->
+                    <img src="https://placehold.co/600x400/22c55e/ffffff?text=Siswa+Perbaiki+PC" alt="Foto layanan siswa sedang maintenance PC" class="w-full h-auto object-cover rounded-lg shadow-md transition duration-300 hover:scale-105">
+                    <!-- Foto 4: Uji Jaringan -->
+                    <img src="https://placehold.co/600x400/fcd34d/1f2937?text=Siswa+Uji+Jaringan" alt="Foto layanan siswa sedang pengujian jaringan" class="w-full h-auto object-cover rounded-lg shadow-md transition duration-300 hover:scale-105">
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Pricelist -->
+        <section id="pricelist" class="py-16 sm:py-24 bg-gray-900">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-yellow-400">Daftar Harga Terbaik</h2>
+                <p class="text-center text-lg text-gray-400 mb-12 max-w-2xl mx-auto">Layanan profesional dengan harga terjangkau. Kualitas terjamin oleh instruktur.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Paket 1: Dasar -->
+                    <div class="pricing-card-shadow bg-gray-800 p-8 rounded-xl flex flex-col">
+                        <h3 class="text-2xl font-bold mb-3 text-gray-100">Paket Instalasi</h3>
+                        <p class="text-gray-400 mb-6">Instalasi sistem operasi & aplikasi standar.</p>
+                        <div class="text-4xl font-extrabold text-yellow-400 mb-6">
+                            Rp 50K<span class="text-lg font-normal text-gray-500">/unit</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-300 flex-grow mb-6">
+                            <li class="flex items-center">✅ Instalasi OS (Win/Linux)</li>
+                            <li class="flex items-center">✅ Instalasi Driver</li>
+                            <li class="flex items-center">✅ Aplikasi Dasar (Office, Browser)</li>
+                            <li class="flex items-center text-gray-600">❌ Perbaikan Hardware</li>
+                        </ul>
+                        <a href="#kontak" class="w-full text-center bg-gray-700 text-yellow-400 py-2 rounded-lg font-semibold hover:bg-gray-600 transition duration-300">Pilih Paket</a>
+                    </div>
+
+                    <!-- Paket 2: Jaringan (Populer) -->
+                    <div class="pricing-card-shadow bg-gray-700 p-8 rounded-xl flex flex-col ring-4 ring-yellow-400 relative">
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-gray-900 text-xs font-bold py-1 px-3 rounded-bl-lg rounded-tr-xl">POPULER</span>
+                        <h3 class="text-2xl font-bold mb-3 text-white">Paket Jaringan</h3>
+                        <p class="text-gray-300 mb-6">Setup jaringan skala kecil dan *troubleshooting*.</p>
+                        <div class="text-4xl font-extrabold text-yellow-400 mb-6">
+                            Rp 75K<span class="text-lg font-normal text-gray-400">/titik</span>
+                        </div>
+                        <ul class="space-y-3 text-white flex-grow mb-6">
+                            <li class="flex items-center">✅ Setting Router/AP</li>
+                            <li class="flex items-center">✅ *Crimp* Kabel UTP (max 15m)</li>
+                            <li class="flex items-center">✅ *Troubleshooting* Jaringan</li>
+                            <li class="flex items-center">✅ Tes Kecepatan & Keamanan</li>
+                        </ul>
+                        <a href="#kontak" class="w-full text-center bg-yellow-400 text-gray-900 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition duration-300">Pilih Paket</a>
+                    </div>
+
+                    <!-- Paket 3: Komplit -->
+                    <div class="pricing-card-shadow bg-gray-800 p-8 rounded-xl flex flex-col">
+                        <h3 class="text-2xl font-bold mb-3 text-gray-100">Paket Komplit</h3>
+                        <p class="text-gray-400 mb-6">Perbaikan menyeluruh dan perawatan PC.</p>
+                        <div class="text-4xl font-extrabold text-yellow-400 mb-6">
+                            Mulai Rp 120K<span class="text-lg font-normal text-gray-500">/unit</span>
+                        </div>
+                        <ul class="space-y-3 text-gray-300 flex-grow mb-6">
+                            <li class="flex items-center">✅ Semua fitur Paket Instalasi</li>
+                            <li class="flex items-center">✅ Pembersihan Virus/Malware</li>
+                            <li class="flex items-center">✅ Perawatan Hardware (Pembersihan Debu)</li>
+                            <li class="flex items-center">✅ Konsultasi Upgrade</li>
+                        </ul>
+                        <a href="#kontak" class="w-full text-center bg-gray-700 text-yellow-400 py-2 rounded-lg font-semibold hover:bg-gray-600 transition duration-300">Pilih Paket</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Halaman Kontak -->
+        <section id="kontak" class="py-16 sm:py-24 bg-gray-900">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-yellow-400">Hubungi Kami</h2>
+                <p class="text-center text-lg text-gray-400 mb-12 max-w-2xl mx-auto">Punya pertanyaan atau ingin memesan layanan? Kirimkan pesan Anda, dan tim kami akan segera merespons.</p>
+
+                <form id="contactForm" class="bg-gray-800 p-8 rounded-xl shadow-2xl border border-gray-700">
+                    <div class="space-y-6">
+                        <div>
+                            <label for="nama" class="block text-sm font-medium text-gray-300 mb-1">Nama Lengkap</label>
+                            <input type="text" id="nama" name="nama" required class="w-full px-4 py-2 border border-gray-600 bg-gray-700 text-gray-100 rounded-lg focus:ring-yellow-400 focus:border-yellow-400" placeholder="Masukkan nama Anda">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-300 mb-1">Email</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-600 bg-gray-700 text-gray-100 rounded-lg focus:ring-yellow-400 focus:border-yellow-400" placeholder="alamat@email.com">
+                        </div>
+                        <div>
+                            <label for="layanan-diminta" class="block text-sm font-medium text-gray-300 mb-1">Layanan yang Diminta</label>
+                            <select id="layanan-diminta" name="layanan-diminta" required class="w-full px-4 py-2 border border-gray-600 bg-gray-700 text-gray-100 rounded-lg focus:ring-yellow-400 focus:border-yellow-400">
+                                <option value="" class="bg-gray-700">-- Pilih Layanan --</option>
+                                <option value="Instalasi" class="bg-gray-700">Instalasi & Perbaikan PC</option>
+                                <option value="Jaringan" class="bg-gray-700">Setting Jaringan Lokal</option>
+                                <option value="Website" class="bg-gray-700">Pembuatan Website Dasar</option>
+                                <option value="Komplit" class="bg-gray-700">Paket Komplit / Maintenance</option>
+                                <option value="Lainnya" class="bg-gray-700">Lainnya</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="pesan" class="block text-sm font-medium text-gray-300 mb-1">Detail Pesan / Pertanyaan</label>
+                            <textarea id="pesan" name="pesan" rows="4" required class="w-full px-4 py-2 border border-gray-600 bg-gray-700 text-gray-100 rounded-lg focus:ring-yellow-400 focus:border-yellow-400" placeholder="Jelaskan kebutuhan Anda..."></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full bg-yellow-400 text-gray-900 font-bold py-3 rounded-lg hover:bg-yellow-500 transition duration-300 transform hover:scale-[1.01] focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:ring-offset-2 focus:ring-offset-gray-900">
+                                Kirim Pesan
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Custom Alert Message Box -->
+                    <div id="alert-message" class="mt-6 p-4 text-center text-sm font-medium rounded-lg hidden" role="alert"></div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 text-white py-8 border-t border-gray-700">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="text-lg font-bold mb-2">Smart-Tech Unit Produksi TKJ</p>
+            <p class="text-gray-500 text-sm">© 2025. Dikelola oleh Siswa/i Jurusan TKJ. Semua hak dilindungi.</p>
+            <div class="mt-4 space-x-4">
+                <a href="#layanan" class="text-yellow-400 hover:text-yellow-300 text-sm">Layanan</a>
+                <span class="text-gray-500">|</span>
+                <a href="#kontak" class="text-yellow-400 hover:text-yellow-300 text-sm">Kontak</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript untuk Interaksi -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const contactForm = document.getElementById('contactForm');
+            const alertMessage = document.getElementById('alert-message');
+
+            // Fungsi untuk Toggle Menu Mobile
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Fungsi untuk menutup menu mobile saat link diklik
+            window.closeMobileMenu = () => {
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            }
+
+            // Fungsi untuk menampilkan pesan sukses (pengganti alert())
+            function showCustomAlert(message, type = 'success') {
+                alertMessage.textContent = message;
+                alertMessage.classList.remove('hidden', 'bg-red-100', 'text-red-700', 'bg-green-100', 'text-green-700');
+
+                if (type === 'success') {
+                    // Skema dark mode untuk success
+                    alertMessage.classList.add('bg-green-700', 'text-green-100'); 
+                } else if (type === 'error') {
+                    // Skema dark mode untuk error
+                    alertMessage.classList.add('bg-red-700', 'text-red-100'); 
+                }
+
+                // Sembunyikan pesan setelah 5 detik
+                setTimeout(() => {
+                    alertMessage.classList.add('hidden');
+                }, 5000);
+            }
+
+            // Penanganan Submit Formulir Kontak
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                // Simulasi pengiriman data (karena ini landing page statis)
+                // Di lingkungan nyata, Anda akan mengirim data ke server/API di sini.
+                
+                const nama = document.getElementById('nama').value;
+                const layanan = document.getElementById('layanan-diminta').value;
+
+                // Tampilkan pesan sukses
+                showCustomAlert(`Terima kasih, ${nama}! Pesan Anda terkait layanan ${layanan} telah kami terima. Tim Smart-Tech akan segera menghubungi Anda.`, 'success');
+
+                // Reset formulir setelah simulasi kirim
+                contactForm.reset();
+            });
+        });
+    </script>
+
+</body>
+</html>
